@@ -1,0 +1,91 @@
+:root {
+    --primary-red: #d90429;
+    --dark-blue: #2b2d42;
+    --light-bg: #edf2f4;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--light-bg);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.registration-container {
+    width: 100%;
+    max-width: 600px;
+}
+
+.form-box {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+.back-link {
+    text-decoration: none;
+    color: var(--dark-blue);
+    font-size: 0.9rem;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.back-link:hover { color: var(--primary-red); }
+
+.header { text-align: center; margin-bottom: 30px; }
+.form-logo { width: 100px; margin-bottom: 10px; }
+.header h1 { color: var(--dark-blue); margin: 0; font-size: 1.8rem; }
+.header p { color: #8d99ae; font-size: 0.95rem; }
+
+.section-title {
+    margin: 25px 0 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid var(--primary-red);
+    color: var(--primary-red);
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.input-field { margin-bottom: 18px; }
+.input-field label { display: block; margin-bottom: 8px; font-weight: 600; color: #4a4e69; }
+
+input[type="text"], input[type="date"], select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+
+.radio-group { display: flex; gap: 20px; padding: 10px 0; }
+
+.submit-btn {
+    width: 100%;
+    background-color: var(--primary-red);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover { background-color: #ef233c; transform: translateY(-2px); }
+.submit-btn:disabled { background-color: #ccc; cursor: not-allowed; }
+
+@media (max-width: 500px) {
+    .row { grid-template-columns: 1fr; }
+}
